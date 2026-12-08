@@ -5,9 +5,9 @@ export type DocumentType = "word" | "cell" | "slide" | "pdf" | "diagram"
 
 /**
  * The platform type used to access the document.
- * - `desktop` - optimized to access the document from a desktop or laptop computer.
- * - `mobile` - optimized to access the document from a tablet or a smartphone.
- * - `embedded` - specifically formed to be easily embedded into a web page.
+ * - `desktop`: optimized to access the document from a desktop or laptop computer.
+ * - `mobile`: optimized to access the document from a tablet or a smartphone.
+ * - `embedded`: a lightweight view-only interface for embedding the document into a web page.
  */
 export type PlatformType = "desktop" | "mobile" | "embedded"
 
@@ -1122,6 +1122,8 @@ export interface EditorConfigBase {
 
     /**
      * The editor opening mode.
+     * When `type` is set to `"embedded"`, this parameter is ignored and the document always
+     * opens for viewing, except for PDF form filling.
      *
      * @forType `desktop` | `mobile` | `embedded`
      * @default "edit"
