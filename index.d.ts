@@ -2526,6 +2526,16 @@ export interface EditorConfigNormal extends EditorConfigBase {
          * @see https://api.onlyoffice.com/docs/docs-api/usage-api/config/editor/customization/customization-standard-branding/#suggestfeature
          */
         suggestFeature?: boolean;
+
+        /**
+         * The symbols to add to the **Symbol** menu on the **Insert** tab of the document, spreadsheet, presentation, and PDF editors.
+         * A number is a Unicode code point, and a string adds its first character. Invalid values are ignored.
+         * The menu shows the recently used symbols first, then these symbols, and then the default ones, up to 25 symbols without duplicates.
+         *
+         * @example [8226, "€", 945]
+         * @see https://api.onlyoffice.com/docs/docs-api/usage-api/config/editor/customization/customization-standard-branding/#symbols
+         */
+        symbols?: Array<number | string>;
     };
 
     /**
